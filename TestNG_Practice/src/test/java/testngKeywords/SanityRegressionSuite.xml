@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="sanityGroup">
+
+	<test name="sanityTests">
+		<groups>
+			<run>
+				<exclude name="functional"/> <!-- to tun only sanity+regression test excluding functional-->
+			</run>
+		</groups>
+		<classes>
+			<class name="testngKeywords.LoginTest"/>	
+			<class name="testngKeywords.SignUpTest"/>
+			<class name="testngKeywords.PaymentTest"/>			
+		</classes>
+	</test>
+</suite>
